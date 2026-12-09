@@ -2,7 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:065F46,100:16A34A&height=210&section=header&text=Ahammed%20Favaz%20K%20M&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20MERN%20Developer%20%E2%80%A2%20Dubai%2C%20UAE%20%E2%80%A2%20Open%20to%20Work&descSize=16&descAlignY=56&descColor=d1fae5&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=16A34A&center=true&vCenter=true&width=560&lines=Full+Stack+MERN+Developer;2+years+building+%26+deploying+web+apps;Based+in+Dubai%2C+UAE;Open+to+new+opportunities" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?
+font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=16A34A&center=true&vCenter=true&width=560&lines=Full+Stack+MERN+Developer;2+years+building+%26+deploying+web+apps;Based+in+Dubai%2C+UAE;Open+to+new+opportunities" alt="Typing SVG" />
 
 <br/>
 
